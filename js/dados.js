@@ -184,6 +184,14 @@ window.PORTAL_DADOS = {
       "subtitulo": "",
       "link": "index.html#mural",
       "imagem": "imagens/banner-livro.svg"
+    },
+    {
+      "posicao": "topo",
+      "titulo": "Feira das Profissões - EPT",
+      "subtitulo": "",
+      "link": "",
+      "id": "lmx8x01am89v",
+      "imagem": "imagens/banner-lmx8x01am89v.jpg"
     }
   ],
   "config": {
