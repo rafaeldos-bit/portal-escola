@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel administrativo | Portal Escola</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="adm" id="login-area" style="max-width:420px;padding-top:60px">
+  <section class="painel on"><h2>Acesso ao painel</h2><p>Entre com o login de administrador.</p>
+  <form id="f-login" style="display:grid;gap:12px">
+    <label>Login <input name="u" autocomplete="username" required></label>
+    <label>Senha <input name="s" type="password" autocomplete="current-password" required></label>
+    <p id="erro-login" role="alert" style="color:#991b1b;margin:0" hidden>Login ou senha incorretos.</p>
+    <button class="btn" type="submit">Entrar</button>
+  </form></section>
+</div>
+<div class="adm" id="app" hidden>
+  <header><h1>Painel administrativo</h1><span><button class="btn sec" type="button" id="sair">Sair</button> <button class="btn sec" type="button" id="fechar">Fechar painel</button></span></header>
+  <div class="abas" role="tablist">
+    <button class="aba on" data-p="p-noticia">Notícia ou artigo</button>
+    <button class="aba" data-p="p-aviso">Aviso ou recado</button>
+    <button class="aba" data-p="p-agenda">Agenda</button>
+    <button class="aba" data-p="p-banner">Banners</button>
+    <button class="aba" data-p="p-config">Contatos e rodapé</button>
+    <button class="aba" data-p="p-gerenciar">Gerenciar e exportar</button>
+  </div>
+
+  <section class="painel on" id="p-noticia">
+    <h2>Publicar notícia ou artigo</h2><p>A matéria ganha página própria e aparece na página inicial com miniatura, data e autor.</p>
+    <form class="f" id="f-noticia">
+      <label class="full">Título <input name="titulo" required maxlength="160"></label>
+      <label>Tipo <select name="tipo"><option>Notícia</option><option>Artigo de aluno</option></select></label>
+      <label>Categoria <input name="categoria" list="cats" required value="Eventos"><datalist id="cats"><option>Eventos</option><option>Conquistas</option><option>Cultura &amp; Leitura</option><option>Comunicados</option><option>Artigos dos alunos</option></datalist></label>
+      <label>Autor <small>(para aluno, inclua a turma)</small><input name="autor" required maxlength="80"></label>
+      <label>Data <input type="date" name="data" required></label>
+      <label class="full">Imagem de capa <small>(vira a miniatura na página inicial)</small><input type="file" name="imagem" accept="image/*"><img class="prev" alt="Prévia da imagem"></label>
+      <label class="full">Legenda da imagem <small>(opcional)</small><input name="legenda" maxlength="160"></label>
+      <label class="full">Resumo <small>(opcional; se vazio, usa o início do texto)</small><input name="resumo" maxlength="200"></label>
+      <label class="full">Texto <small>(deixe uma linha em branco entre os parágrafos)</small><textarea name="texto" required></textarea></label>
+      <div class="full"><button class="btn" type="submit">Publicar</button></div>
+    </form>
+  </section>
+
+  <section class="painel" id="p-aviso">
+    <h2>Mural de recados e avisos</h2><p>Aparece na barra lateral como nota no mural.</p>
+    <form class="f" id="f-aviso">
+      <label>Tipo <select name="tipo"><option>Aviso</option><option>Recado</option></select></label>
+      <label>Título <input name="titulo" required maxlength="80"></label>
+      <label class="full">Mensagem <textarea name="texto" required maxlength="300" style="min-height:90px"></textarea></label>
+      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" name="importante" style="width:auto"> Marcar como importante</label>
+      <div class="full"><button class="btn" type="submit">Publicar</button></div>
+    </form>
+  </section>
+
+  <section class="painel" id="p-agenda">
+    <h2>Agenda escolar</h2><p>Eventos futuros aparecem na barra lateral, em ordem de data.</p>
+    <form class="f" id="f-agenda">
+      <label>Data <input type="date" name="data" required></label>
+      <label>Horário <input name="hora" placeholder="19h00 ou Dia todo" required maxlength="20"></label>
+      <label>Evento <input name="titulo" required maxlength="100"></label>
+      <label>Local <input name="local" maxlength="60"></label>
+      <div class="full"><button class="btn" type="submit">Adicionar à agenda</button></div>
+    </form>
+  </section>
+
+  <section class="painel" id="p-banner">
+    <h2>Banners informativos</h2><p>Banner de topo: formato largo, ideal 1456x180. Banner lateral: ideal 600x500. Sem imagem, o portal desenha um banner com o texto.</p>
+    <form class="f" id="f-banner">
+      <label>Posição <select name="posicao"><option value="topo">Topo do site</option><option value="lateral">Barra lateral</option></select></label>
+      <label>Título <input name="titulo" required maxlength="80"></label>
+      <label>Subtítulo <input name="subtitulo" maxlength="120"></label>
+      <label>Link <small>(opcional)</small><input name="link" placeholder="https://..."></label>
+      <label class="full">Imagem do banner <small>(opcional)</small><input type="file" name="imagem" accept="image/*"><img class="prev" alt="Prévia do banner"></label>
+      <div class="full"><button class="btn" type="submit">Publicar banner</button></div>
+    </form>
+  </section>
+
+  <section class="painel" id="p-config">
+    <h2>Contatos, redes sociais e rodapé</h2><p>Atualiza a barra superior e o rodapé de todas as páginas. Campos de rede social vazios deixam de aparecer.</p>
+    <form class="f" id="f-config">
+      <label>Telefone <input name="telefone" maxlength="30"></label>
+      <label>E-mail <input name="email" type="email" maxlength="80"></label>
+      <label>WhatsApp <small>(só o número com DDD)</small><input name="whatsapp" maxlength="30"></label>
+      <label>Instagram <small>(link)</small><input name="instagram" placeholder="https://instagram.com/..."></label>
+      <label>Facebook <small>(link)</small><input name="facebook" placeholder="https://facebook.com/..."></label>
+      <label>YouTube <small>(link)</small><input name="youtube" placeholder="https://youtube.com/..."></label>
+      <label class="full">Texto sobre a escola (rodapé) <input name="sobre" maxlength="200"></label>
+      <label>Endereço <input name="endereco" maxlength="120"></label>
+      <label>Horário de atendimento <input name="horario" maxlength="120"></label>
+      <div class="full"><button class="btn" type="submit">Salvar alterações</button></div>
+    </form>
+    <h2 style="margin-top:28px">Login do painel</h2><p>Troque o login e a senha de acesso deste navegador.</p>
+    <form class="f" id="f-senha">
+      <label>Novo login <input name="u" required maxlength="40" autocomplete="off"></label>
+      <label>Nova senha <input name="s" type="password" required minlength="6" autocomplete="new-password"></label>
+      <div class="full"><button class="btn" type="submit">Alterar login e senha</button></div>
+    </form>
+  </section>
+
+  <section class="painel" id="p-gerenciar">
+    <h2>Gerenciar e exportar</h2>
+    <p class="aviso">As publicações ficam salvas neste navegador. Para colocar no GitHub ou em outro computador, clique em <b>Exportar para o site</b>: o ZIP traz <code>js/dados.js</code> e a pasta <code>imagens/</code> com as fotos publicadas. Extraia por cima da pasta do site e envie ao GitHub.</p>
+    <p><button class="btn" type="button" id="exportar">Exportar para o site (.zip)</button> <button class="btn sec" type="button" id="limpar-local">Limpar publicações deste navegador</button></p>
+    <div id="gestao"></div>
+  </section>
+</div>
+<script src="js/dados.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

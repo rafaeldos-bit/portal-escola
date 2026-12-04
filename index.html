@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portal Escola: notícias, artigos dos alunos, mural de avisos e agenda escolar.">
+<title>Portal Escola | Notícias, Avisos e Agenda</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="home">
+<div id="cabecalho"></div>
+<main class="wrap grade">
+  <section id="noticias" aria-labelledby="t-not">
+    <h2 class="sec" id="t-not">Notícias e artigos dos alunos</h2>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+    <div class="feedback" id="feedback" hidden><span id="feedback-txt"></span><button type="button" class="btn sec" id="limpar">Limpar busca</button></div>
+    <div class="cards" id="lista"></div>
+  </section>
+  <aside class="lateral" id="lateral" aria-label="Mural, agenda e banners"></aside>
+</main>
+<div id="rodape"></div>
+<script src="js/dados.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
