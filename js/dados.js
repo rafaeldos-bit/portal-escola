@@ -162,14 +162,6 @@ window.PORTAL_DADOS = {
   ],
   "banners": [
     {
-      "id": "b1",
-      "posicao": "topo",
-      "titulo": "Matrículas abertas 2027",
-      "subtitulo": "Ensino Fundamental e Médio",
-      "link": "index.html#mural",
-      "imagem": "imagens/banner-matriculas.svg"
-    },
-    {
       "id": "b2",
       "posicao": "lateral",
       "titulo": "Boletim do 3º trimestre",
@@ -190,8 +182,16 @@ window.PORTAL_DADOS = {
       "titulo": "Feira das Profissões - EPT",
       "subtitulo": "",
       "link": "",
-      "id": "lmx8x01am89v",
-      "imagem": "imagens/banner-lmx8x01am89v.jpg"
+      "id": "lmx8xuq8rycm",
+      "imagem": "imagens/banner-lmx8xuq8rycm.jpg"
+    },
+    {
+      "posicao": "lateral",
+      "titulo": "Desenvolvimento sistemas",
+      "subtitulo": "",
+      "link": "",
+      "id": "lmx8xvx7os0p",
+      "imagem": "imagens/banner-lmx8xvx7os0p.jpg"
     }
   ],
   "config": {
