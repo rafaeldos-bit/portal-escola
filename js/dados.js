@@ -2,6 +2,54 @@
 window.PORTAL_DADOS = {
   "noticias": [
     {
+      "titulo": "Segurança nas Escolas: O Papel de Todos na Construção de um Ambiente Acolhedor",
+      "tipo": "Artigo de aluno",
+      "categoria": "Artigos dos alunos",
+      "autor": "Iasmym Vitória - Aluna do 3º Desenvolvimento",
+      "data": "2026-12-04",
+      "legenda": "",
+      "resumo": "A segurança nas escolas é essencial para garantir que estudantes, professores e funcionários possam conviver e aprender em um ambiente tranquilo, respeitoso e protegido. ",
+      "texto": "A segurança nas escolas é essencial para garantir que estudantes, professores e funcionários possam conviver e aprender em um ambiente tranquilo, respeitoso e protegido. A escola deve ser um espaço de conhecimento, acolhimento e desenvolvimento, no qual todos se sintam seguros.\n\nA importância da segurança escolar\n\nUm ambiente escolar seguro favorece a aprendizagem, a concentração e o bem-estar. Quando os alunos se sentem protegidos, conseguem participar das aulas e das atividades com mais confiança. A segurança também contribui para prevenir acidentes, conflitos, intimidação e situações de violência.\n\nPrincipais cuidados e medidas de prevenção\n\nA prevenção começa com regras claras de convivência, respeito às diferenças e diálogo entre alunos, professores e famílias. A escola deve manter seus espaços em boas condições, cuidar da entrada e da saída dos estudantes, orientar visitantes e possuir procedimentos conhecidos para emergências.\n\nO papel da comunidade escolar\n\nA responsabilidade pela segurança é compartilhada. A direção deve organizar medidas de proteção; os professores devem promover o respeito; os estudantes precisam seguir as regras e comunicar situações preocupantes; e as famílias devem manter diálogo com a escola.\n\nBullying e violência\n\nO bullying é uma forma repetida de agressão ou humilhação que pode acontecer pessoalmente ou pela internet. Ele prejudica a saúde emocional, a convivência e o desempenho escolar. Apelidos ofensivos, ameaças, exclusão e perseguições não devem ser tratados como brincadeiras.\n\nTecnologia e segurança\n\nA tecnologia pode ajudar na comunicação e na organização da escola, mas precisa ser utilizada com responsabilidade. É importante proteger dados pessoais, não compartilhar imagens de colegas sem autorização e informar a um adulto quando houver ameaças ou conteúdos preocupantes.\n\nPortanto, a segurança nas escolas depende de prevenção, respeito, diálogo e participação de toda a comunidade. Não basta cuidar apenas da estrutura física: também é necessário proteger o bem-estar emocional e promover uma convivência sem discriminação e violência. Com ações conjuntas entre escola, estudantes e famílias, é possível construir um ambiente mais seguro, acolhedor e adequado à aprendizagem.",
+      "id": "lmx91d7taqx8",
+      "imagem": "imagens/noticia-lmx91d7taqx8.jpg"
+    },
+    {
+      "titulo": "A Importância e os Desafios do Esporte na Escola",
+      "tipo": "Artigo de aluno",
+      "categoria": "Artigos dos alunos",
+      "autor": "João Victor, Gabriel, Edilson e Jackson - Alunos 3º Desenvolvimento",
+      "data": "2026-12-04",
+      "legenda": "",
+      "resumo": "O Projeto Esporte na Escola proporcionou resultados positivos no desenvolvimento dos alunos, contribuindo para a melhoria da saúde física e mental, da socialização e da qualidade de vida no ambiente e",
+      "texto": "A Importância e os Desafios do Esporte na Escola\n\nPontos Negativos na Escola\nUm dos principais problemas é o risco de os estudantes se machucarem, pois existem estruturas de ferro dentro da quadra. Durante as partidas, os jogadores podem acabar se batendo nessas grades ou chutando o ferro. Além disso, a quadra é muito pequena para a realização das atividades.\n\nPontos Positivos\nPor outro lado, a prática esportiva traz grandes benefícios, pois ajuda a melhorar a saúde das pessoas, incentivando-as a se exercitarem mais. Também contribui para a socialização entre os outros alunos.\n\nPara que Servem as Atividades Esportivas\nO esporte serve para ajudar na saúde, promover a socialização com outras pessoas e distrair a mente. Além disso, desenvolve a coordenação motora, ensina o trabalho em equipe e incentiva o respeito, a disciplina e a cooperação entre os alunos.\n\nResultados Alcançados – Projeto Esporte na Escola\nO Projeto Esporte na Escola proporcionou resultados positivos no desenvolvimento dos alunos, contribuindo para a melhoria da saúde física e mental, da socialização e da qualidade de vida no ambiente escolar. Por meio das atividades esportivas e recreativas, os estudantes tiveram a oportunidade de desenvolver habilidades motoras, estimular o trabalho em equipe, fortalecer o respeito às diferenças e compreender a importância da disciplina, da cooperação e do espírito esportivo.",
+      "id": "lmx90xw13ecj",
+      "imagem": "imagens/noticia-lmx90xw13ecj.jpg"
+    },
+    {
+      "titulo": "Tecnologia na Escola: Benefícios, Desafios e Impactos na Educação",
+      "tipo": "Artigo de aluno",
+      "categoria": "Artigos dos alunos",
+      "autor": "Maria Eduarda, Gustavo e André - Alunos 3º Desenvolvimento",
+      "data": "2026-12-04",
+      "legenda": "",
+      "resumo": "A presença da tecnologia no ambiente escolar tem transformado a maneira como o ensino e a aprendizagem acontecem no dia a dia.",
+      "texto": "A presença da tecnologia no ambiente escolar tem transformado a maneira como o ensino e a aprendizagem acontecem no dia a dia. Para compreender melhor esse cenário, é importante analisar tanto as vantagens quanto os desafios que os recursos digitais trazem para a sala de aula.\n\nPontos Positivos\nEntre os principais benefícios da tecnologia na escola destacam-se a facilidade de aprendizagem e o rápido acesso à informação. Além disso, o uso de ferramentas digitais permite a criação de aulas mais dinâmicas, tornando o processo educativo mais atrativo para os estudantes.\n\nPontos Negativos\nPor outro lado, existem desafios que precisam de atenção, como a distração durante as atividades e o risco de dependência de aparelhos eletrônicos. Somam-se a isso a disseminação de informações falsas na internet e a desigualdade causada pela falta de acesso à rede por parte de alguns alunos.\n\nPara que Servem os Recursos Tecnológicos\nNa prática, a tecnologia serve para facilitar o aprendizado, auxiliar na realização de pesquisas e melhorar a comunicação entre alunos e professores. Ela também torna as aulas mais interessantes e prepara os estudantes para o futuro, ajudando-os a desenvolver conhecimentos e habilidades digitais essenciais.\n\nResultados Alcançados\nQuando bem aplicada, a integração tecnológica gera resultados expressivos no ambiente escolar, tais como:\n\n* Melhor desempenho dos alunos e maior facilidade para aprender;\n* Ampliação do conhecimento e do acesso à informação;\n* Desenvolvimento da criatividade e melhora na qualidade das pesquisas e atividades;\n* Aulas mais dinâmicas e interativas;\n* Melhor preparação dos jovens para o mercado de trabalho.\n\nConsiderações Finais\nA tecnologia na escola é uma ferramenta muito importante, pois facilita o aprendizado, apoia as pesquisas e torna as aulas mais interessantes. Contudo, ela deve ser utilizada com responsabilidade e equilíbrio para não prejudicar a concentração e o rendimento dos alunos.\n\n*Autores: Maria Eduarda, Gustavo e André*",
+      "id": "lmx90sa61svy",
+      "imagem": "imagens/noticia-lmx90sa61svy.jpg"
+    },
+    {
+      "titulo": "Saúde na Escola: Aprender também é se cuidar!",
+      "tipo": "Artigo de aluno",
+      "categoria": "Artigos dos alunos",
+      "autor": "Maria Eduarda",
+      "data": "2026-12-04",
+      "legenda": "",
+      "resumo": "A importância da saúde na escola   Na minha opinião, a saúde na escola é muito importante, pois é nesse ambiente que os estudantes passam boa parte do seu dia.",
+      "texto": "A importância da saúde na escola   Na minha opinião, a saúde na escola é muito importante, pois é nesse ambiente que os estudantes passam boa parte do seu dia. Por isso, é necessário cuidar não apenas da aprendizagem, mas também do bem-estar físico e mental de todos.   A escola deve incentivar hábitos saudáveis, como uma boa alimentação, a prática de atividades físicas, a higiene pessoal e o consumo de água. Além disso, é importante conversar sobre saúde mental, respeito e convivência, pois os problemas emocionais também podem prejudicar o desempenho dos alunos.\nOutro ponto importante é oferecer uma alimentação de qualidade, manter os ambientes limpos e promover campanhas de prevenção de doenças. Essas atitudes ajudam a construir um ambiente mais seguro e agradável para todos.   Portanto, acredito que cuidar da saúde na escola é uma responsabilidade de todos: alunos, professores, funcionários e direção. Uma escola saudável é um lugar onde todos podem aprender, crescer e se desenvolver com mais qualidade de vida.   \n\nPilares e mensagens de destaque:\n\n   * Alimentação balanceada\n   * Atividade física\n   * Hidratação\n   * Higiene pessoal\n   * Saúde mental\n\nUma escola saudável é um lugar onde todos podem aprender, crescer e se desenvolver!Juntos por uma escola mais saudável!  ",
+      "id": "lmx8ymb2nnv6",
+      "imagem": "imagens/noticia-lmx8ymb2nnv6.jpg"
+    },
+    {
       "titulo": "A Importância da Cultura Escolar na Formação dos Alunos",
       "tipo": "Artigo de aluno",
       "categoria": "Artigos dos alunos",
@@ -12,66 +60,6 @@ window.PORTAL_DADOS = {
       "texto": "A cultura escolar é um conjunto de valores, costumes, regras, conhecimentos e atitudes que fazem parte do cotidiano de uma escola. Ela é muito importante para a formação dos alunos, pois contribui não apenas para o aprendizado das matérias, mas também para o desenvolvimento pessoal e social de cada estudante.\n\nDentro do ambiente escolar, aprendemos a respeitar as diferenças, trabalhar em equipe, cumprir regras e conviver com outras pessoas. Além disso, a escola transmite conhecimentos e incentiva valores como respeito, responsabilidade, solidariedade e igualdade. Essas atitudes ajudam a formar cidadãos mais conscientes e preparados para viver em sociedade.\n\nEntretanto, para que exista uma boa cultura escolar, é necessário que alunos, professores, funcionários e famílias trabalhem juntos. O respeito, o diálogo e a participação de todos são fundamentais para construir um ambiente acolhedor, onde todos tenham oportunidades de aprender e se desenvolver.\n\nPortanto, a cultura escolar vai muito além das salas de aula e dos livros. Ela está presente nas atitudes e nas relações do dia a dia. Por isso, é essencial valorizar uma cultura escolar baseada no respeito, na união e na educação, contribuindo para uma escola melhor e uma sociedade mais justa.",
       "id": "lmx8mlvxcczk",
       "imagem": "imagens/noticia-lmx8mlvxcczk.jpg"
-    },
-    {
-      "id": "a2",
-      "tipo": "Artigo de aluno",
-      "categoria": "Artigos dos alunos",
-      "titulo": "Por que ler muda a gente",
-      "autor": "Pedro Henrique Souza, 9º ano A",
-      "data": "2026-12-01",
-      "imagem": "imagens/aluno-leitura.svg",
-      "legenda": "",
-      "resumo": "Um aluno do 9º ano fala sobre o hábito da leitura.",
-      "texto": "Eu achava que ler era coisa de tarefa. Só mudei de ideia quando peguei um livro de aventura emprestado na biblioteca e fiquei acordado até tarde para saber o fim.\n\nDepois disso, comecei a reparar em como os autores constroem as histórias, e isso melhorou até as minhas redações.\n\nAgora tento ler vinte minutos por dia. Parece pouco, mas no fim do mês já são alguns livros."
-    },
-    {
-      "id": "a1",
-      "tipo": "Artigo de aluno",
-      "categoria": "Artigos dos alunos",
-      "titulo": "Meu primeiro projeto de robótica: o que aprendi errando",
-      "autor": "Ana Beatriz Lima, 2º ano B",
-      "data": "2026-11-20",
-      "imagem": "imagens/aluno-feira.svg",
-      "legenda": "",
-      "resumo": "Uma aluna conta como transformou os erros do protótipo em aprendizado.",
-      "texto": "No começo, meu robô não andava nem dois palmos sem bater na parede. Foram três semanas de testes até entender que o problema estava no sensor, e não no motor, como todo mundo achava.\n\nO que mais me marcou foi trabalhar em equipe. Cada um ficou responsável por uma parte e, quando juntamos tudo, percebi que errar junto é bem mais fácil de aguentar.\n\nSe você pensa em entrar no Clube de Robótica, minha dica é simples: comece, mesmo sem saber nada."
-    },
-    {
-      "id": "n1",
-      "tipo": "Notícia",
-      "categoria": "Eventos",
-      "titulo": "Feira de Ciências e Tecnologia 2026 reúne mais de 40 projetos sustentáveis",
-      "autor": "Coordenação Pedagógica",
-      "data": "2026-11-12",
-      "imagem": "imagens/feira-ciencias.svg",
-      "legenda": "Estudantes do Ensino Médio durante a exposição no ginásio poliesportivo.",
-      "resumo": "Alunos apresentaram soluções em energia limpa, reciclagem e robótica educacional.",
-      "texto": "Os alunos apresentaram soluções inovadoras focadas em energia limpa, reciclagem e robótica educacional. O evento contou com a participação das famílias e avaliação de professores convidados.\n\nEntre os destaques estiveram um carregador solar feito com material reutilizado, um sistema de irrigação automatizado para a horta da escola e um braço robótico controlado por sensores.\n\nA organização agradece a todos os estudantes, professores e responsáveis que tornaram a feira possível. Os melhores projetos seguem para a mostra regional no próximo semestre."
-    },
-    {
-      "id": "n2",
-      "tipo": "Notícia",
-      "categoria": "Conquistas",
-      "titulo": "Estudantes conquistam medalhas na Olimpíada Brasileira de Matemática",
-      "autor": "Prof. Carlos Mendes",
-      "data": "2026-11-08",
-      "imagem": "imagens/olimpiada-matematica.svg",
-      "legenda": "",
-      "resumo": "Cinco alunos garantiram medalhas de prata e bronze na fase nacional.",
-      "texto": "Com dedicação nas aulas de reforço e grupos de estudo, cinco alunos da nossa escola garantiram medalhas de prata e bronze na fase nacional da competição.\n\nOs encontros de preparação aconteciam duas vezes por semana, no contraturno, e reuniam estudantes do 8º ano ao 3º ano do Ensino Médio.\n\nParabéns aos medalhistas e aos colegas que participaram da preparação. As inscrições para o grupo de estudos de 2027 abrem em fevereiro."
-    },
-    {
-      "id": "n3",
-      "tipo": "Notícia",
-      "categoria": "Cultura & Leitura",
-      "titulo": "Biblioteca recebe 200 novos títulos de literatura nacional e estrangeira",
-      "autor": "Equipe da Biblioteca",
-      "data": "2026-11-03",
-      "imagem": "imagens/biblioteca.svg",
-      "legenda": "",
-      "resumo": "O acervo já está catalogado e disponível para empréstimo gratuito.",
-      "texto": "O acervo já está catalogado e disponível para empréstimo gratuito a todos os alunos e professores durante o horário regular de funcionamento.\n\nA seleção incluiu romances, poesia, quadrinhos e livros de divulgação científica, escolhidos a partir das sugestões enviadas pelos próprios estudantes.\n\nQuem quiser sugerir novos títulos pode deixar o pedido na caixa de sugestões, ao lado do balcão de empréstimo."
     }
   ],
   "avisos": [
@@ -82,14 +70,6 @@ window.PORTAL_DADOS = {
       "titulo": "Rematrícula 2027",
       "texto": "O prazo para confirmação de vaga vai até 18/12, na secretaria.",
       "data": "2026-12-01"
-    },
-    {
-      "id": "v2",
-      "tipo": "Aviso",
-      "importante": false,
-      "titulo": "Entrega de boletins",
-      "texto": "Disponível no portal do aluno e presencialmente em 15/12, das 8h às 12h.",
-      "data": "2026-12-02"
     },
     {
       "id": "v3",
@@ -118,41 +98,6 @@ window.PORTAL_DADOS = {
   ],
   "agenda": [
     {
-      "id": "e1",
-      "data": "2026-12-05",
-      "hora": "09h00",
-      "titulo": "Mostra Cultural e apresentação de teatro",
-      "local": "Pátio Coberto"
-    },
-    {
-      "id": "e2",
-      "data": "2026-12-09",
-      "hora": "19h00",
-      "titulo": "Reunião de Pais e Mestres",
-      "local": "Auditório Principal"
-    },
-    {
-      "id": "e3",
-      "data": "2026-12-11",
-      "hora": "14h00",
-      "titulo": "Conselho de Classe",
-      "local": "Sala dos Professores"
-    },
-    {
-      "id": "e4",
-      "data": "2026-12-15",
-      "hora": "08h00",
-      "titulo": "Entrega de boletins",
-      "local": "Secretaria"
-    },
-    {
-      "id": "e5",
-      "data": "2026-12-18",
-      "hora": "19h00",
-      "titulo": "Encerramento do ano letivo",
-      "local": "Ginásio"
-    },
-    {
       "data": "2026-12-04",
       "hora": "A partir das 8:00",
       "titulo": "Participe conosco da Feira das Profissões!",
@@ -161,14 +106,6 @@ window.PORTAL_DADOS = {
     }
   ],
   "banners": [
-    {
-      "id": "b2",
-      "posicao": "lateral",
-      "titulo": "Boletim do 3º trimestre",
-      "subtitulo": "",
-      "link": "index.html#agenda",
-      "imagem": "imagens/banner-boletim.svg"
-    },
     {
       "id": "b3",
       "posicao": "lateral",
@@ -192,6 +129,14 @@ window.PORTAL_DADOS = {
       "link": "",
       "id": "lmx8xvx7os0p",
       "imagem": "imagens/banner-lmx8xvx7os0p.jpg"
+    },
+    {
+      "posicao": "topo",
+      "titulo": "FEIRA DAS PROFISSOES - EPT",
+      "subtitulo": "",
+      "link": "",
+      "id": "lmx8tnesvi6w",
+      "imagem": "imagens/banner-lmx8tnesvi6w.jpg"
     }
   ],
   "config": {
