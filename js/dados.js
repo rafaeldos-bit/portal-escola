@@ -64,22 +64,6 @@ window.PORTAL_DADOS = {
   ],
   "avisos": [
     {
-      "id": "v1",
-      "tipo": "Aviso",
-      "importante": true,
-      "titulo": "Rematrícula 2027",
-      "texto": "O prazo para confirmação de vaga vai até 18/12, na secretaria.",
-      "data": "2026-12-01"
-    },
-    {
-      "id": "v3",
-      "tipo": "Recado",
-      "importante": false,
-      "titulo": "Campanha do Livro Solidário",
-      "texto": "Doe livros paradidáticos em bom estado na caixa da portaria principal.",
-      "data": "2026-11-28"
-    },
-    {
       "id": "v4",
       "tipo": "Recado",
       "importante": false,
@@ -107,14 +91,6 @@ window.PORTAL_DADOS = {
   ],
   "banners": [
     {
-      "id": "b3",
-      "posicao": "lateral",
-      "titulo": "Campanha do Livro Solidário",
-      "subtitulo": "",
-      "link": "index.html#mural",
-      "imagem": "imagens/banner-livro.svg"
-    },
-    {
       "posicao": "topo",
       "titulo": "Feira das Profissões - EPT",
       "subtitulo": "",
@@ -140,14 +116,14 @@ window.PORTAL_DADOS = {
     }
   ],
   "config": {
-    "telefone": "(86) 3200-0000",
+    "telefone": "(86) 0000-0000",
     "email": "contato@portalescola.edu.br",
-    "whatsapp": "(86) 93200-0000",
-    "instagram": "https://instagram.com",
-    "facebook": "https://facebook.com",
-    "youtube": "https://youtube.com",
-    "sobre": "Transparência, educação de qualidade e comunicação ativa entre escola, alunos e responsáveis.",
-    "endereco": "Rua da Educação, nº 100 - Centro",
+    "whatsapp": "(86) 0000-0000",
+    "instagram": "https://rafaeldos-bit.github.io/portal-escola/index.html",
+    "facebook": "https://rafaeldos-bit.github.io/portal-escola/index.html",
+    "youtube": "https://rafaeldos-bit.github.io/portal-escola/index.html",
+    "sobre": "Desenvolvido por Alunos do 3º Desenvolvimento de Sistemas 2026 - CETI Severiano Sousa",
+    "endereco": "Rua São Paulo, nº  - Acarape",
     "horario": "Secretaria: segunda a sexta, 07h às 18h"
   }
 };
